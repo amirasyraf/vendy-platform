@@ -1,0 +1,37 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: awsubuntu
+  title: awsubuntu
+  description: ubuntu VM on aws (XS) for team teama
+  annotations:
+    cf/status: provisioning
+    cf/public-ip: ""
+    cf/ssh-user: ubuntu
+    cf/instance-id: ""
+    cf/instance-type: ""
+    cf/requested-by: user1
+    cf/requested-at: "2026-12-04T00:46:12Z"
+    cf/request-id: 9204c205-ce59-4324-a53b-795f306242ca
+    cf/run-id: "47238471356"
+    cf/run-url: https://github.com/amirasyraf/vendy-platform/actions/runs/47238471356
+spec:
+  type: vm
+  owner: group:default/teama
+  lifecycle: poc
+  compute:
+    platform: aws
+    os: ubuntu
+    imageVersion: "26.04"
+    size: XS
+  configuration:
+    software:
+      - git
+      - htop
+      - nginx
+      - docker
+    adJoin: true
+  billing:
+    costCenter: test
+    projectCode: test
+  cloudTags: {}
