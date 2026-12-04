@@ -13,8 +13,8 @@ metadata:
     cf/requested-by: user1
     cf/requested-at: "2026-12-04T00:46:12Z"
     cf/request-id: 9204c205-ce59-4324-a53b-795f306242ca
-    cf/run-id: "47238932554"
-    cf/run-url: https://github.com/amirasyraf/vendy-platform/actions/runs/47238932554
+    cf/run-id: "47239870118"
+    cf/run-url: https://github.com/amirasyraf/vendy-platform/actions/runs/47239870118
 spec:
   type: vm
   owner: group:default/teama
