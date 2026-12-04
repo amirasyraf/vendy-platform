@@ -5,7 +5,7 @@ metadata:
   title: awsubuntu
   description: ubuntu VM on aws (XS) for team teama
   annotations:
-    cf/status: frying
+    cf/status: ready
     cf/public-ip: "3.26.33.207"
     cf/ssh-user: ubuntu
     cf/instance-id: "i-08ce101398c8cd594"
@@ -13,8 +13,9 @@ metadata:
     cf/requested-by: user1
     cf/requested-at: "2026-12-04T00:46:12Z"
     cf/request-id: 9204c205-ce59-4324-a53b-795f306242ca
-    cf/run-id: "47241996148"
-    cf/run-url: https://github.com/amirasyraf/vendy-platform/actions/runs/47241996148
+    cf/run-id: "47242200097"
+    cf/run-url: https://github.com/amirasyraf/vendy-platform/actions/runs/47242200097
+    cf/ready-at: "2026-12-04T01:18:00Z"
 spec:
   type: vm
   owner: group:default/teama
