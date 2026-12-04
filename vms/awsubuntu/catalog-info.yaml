@@ -5,7 +5,7 @@ metadata:
   title: awsubuntu
   description: ubuntu VM on aws (XS) for team teama
   annotations:
-    cf/status: provisioning
+    cf/status: frying
     cf/public-ip: "3.26.33.207"
     cf/ssh-user: ubuntu
     cf/instance-id: "i-08ce101398c8cd594"
